@@ -1,0 +1,22 @@
+{
+  "id": "/app",
+  "name": "Stockton Drywall",
+  "short_name": "Stockton",
+  "description": "Your messages, estimate requests, pictures and website visitors, in one place.",
+  "start_url": "/app?from=home-screen",
+  "scope": "/app",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f6fb",
+  "theme_color": "#015dad",
+  "icons": [
+    { "src": "/app/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/app/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/app/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Messages", "url": "/app#/chats", "icons": [{ "src": "/app/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Estimate requests", "url": "/app#/leads", "icons": [{ "src": "/app/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Change a picture", "url": "/app#/pictures", "icons": [{ "src": "/app/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
